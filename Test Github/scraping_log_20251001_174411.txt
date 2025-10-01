@@ -1,0 +1,19 @@
+[17:44:11] Iniciando navegador...
+[17:44:12] Navegador iniciado correctamente
+[17:44:12] Procesando (1/4): Empresa Nacional de Telecomunicaciones SA
+[17:44:20] Captura guardada: Empresa_Nacional_de_Telecomunicaciones_SA_20251001_174420.png
+[17:44:20] RUT encontrado: 92.580.000-7 (2 resultados)
+[17:44:23] Procesando (2/4): Sodimac
+[17:44:27] Captura guardada: Sodimac_20251001_174427.png
+[17:44:27] RUT encontrado: 96.792.430-K (6 resultados)
+[17:44:29] Procesando (3/4): Falabella
+[17:44:33] Captura guardada: Falabella_20251001_174433.png
+[17:44:33] RUT encontrado: 90.749.000-9 (28 resultados)
+[17:44:35] Procesando (4/4): Bananananaa
+[17:44:39] Captura guardada: Bananananaa_20251001_174439.png
+[17:44:39] No se encontraron resultados para: Bananananaa
+[17:44:42] Guardando resultados...
+[17:44:42] CSV simple guardado: resultados_simple_20251001_174442.csv
+[17:44:42] CSV detallado guardado: resultados_detallados_20251001_174442.csv
+[17:44:42] Procesamiento completado exitosamente
+[17:44:42] Navegador cerrado
